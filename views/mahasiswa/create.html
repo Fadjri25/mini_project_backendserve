@@ -1,0 +1,22 @@
+<h2 class="text-xl font-bold mb-4">
+  Tambah Mahasiswa Baru
+</h2>
+<form method="POST" action="/mahasiswa/store">
+  
+  <label class="block mb-2">Nama Mahasiswa</label>
+  <input type="text" name="nama" class="border p-2 w-full mb-4" required>
+  
+  <label class="block mb-2">Pilih Jurusan</label>
+  <select name="jurusan_id" class="border p-2 w-full mb-4" required>
+    <option value="" disabled selected>-- Klik Untuk Memilih Jurusan --</option>
+    {{jurusan_options}}
+  </select>
+  
+  <label class="block mb-2">Tahun Angkatan</label>
+  <input type="number" name="angkatan" class="border p-2 w-full mb-4" required>
+  
+  <button type="submit" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">
+    Simpan Data
+  </button>
+  
+</form>
